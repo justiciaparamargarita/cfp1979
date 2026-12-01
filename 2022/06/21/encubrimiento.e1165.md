@@ -2250,6 +2250,9 @@ eso debe tener un nombre en medicina.
 
 Viaje a la Guardia
 
+[imagen: recorte de la historia clínica, foja 77 (20/03/2020, Clínica Médica Guardia, 22:04 hs); transcripción completa en mpf00462972/historia_clinica/transcripciones/077.md] [sello: Florencia Valenti | Médica UBA | M.N. 157.163, cortado en el borde derecho del recorte]
+Texto visible: «20/03/20 Clinica Medica Guardia / 22:04hs Acudimos al llamado de enfermería / refiriendo que el familiar en disconfor[…] / con la atención de la Sala estaba movi[…] / a la pte con su cama por los […] / del 1º piso para su traslado a algu[…] / Sector del Hospital; previo a esto infor[…] / supervisor de enfermería que dicho fa[…]»
+
 Prueba de que llamaron a la Guardia porque dije que iba a llevarla a la Guardia.
 94
 4.3.15.
@@ -2264,6 +2267,8 @@ COVID.
 4.3.16.
 
 Negación del expediente
+
+[captura: correo de Rodrigo Branca <RBranca@fiscalias.gob.ar>, lun. 27 jul. 2020 13:54, que dice que el caso «se encuentra digitalizado en su totalidad» y que no hay «otras actuaciones que las ya remitidas»; el correo completo está en mpf00462972/2020/07/27/correo_harari_solicita_copia_expediente.md] [firma: no tiene; la captura muestra solo el encabezado y el cuerpo del correo]
 
 Lo que tenía que hacer la Fiscalia, era comprimir una carpeta y enviarla por WeTransfer. Dos minutos de trabajo.
 
